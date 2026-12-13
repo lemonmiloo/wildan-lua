@@ -98,7 +98,6 @@
 98
 99
 100
-1000
 101
 202
 303
@@ -325,7 +324,7 @@ seedd
 seed1
 seed2
 seeds1
-seed2
+seeds2
 sed
 seds
 block
@@ -347,7 +346,7 @@ farm1
 farm2
 fram
 farms1
-farm2
+farms2
 stock
 stock1
 stock2
